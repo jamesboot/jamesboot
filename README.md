@@ -7,6 +7,7 @@
     <div id="badges">
       <a href="https://www.linkedin.com/in/james-boot-phd-051002a0/">
         <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn Badge"/>
+      </a>
     </div>
   <picture>
     <img src="https://komarev.com/ghpvc/?username=jamesboot&style=flat-square&color=blue" alt=""/>
@@ -16,11 +17,20 @@
 # :mega: About me
 
 ## :alarm_clock: TL;DR
-- 🔭 I’m currently working on: implementing ML models in analysis & pipeline automation & spatial transcriptomics neighbourhood analysis (interactVis)!
+- 🔭 I’m currently working on: implementing ML models in analysis & pipeline automation & spatial transcriptomics neighbourhood analysis!
 - 🌱 I’m currently learning: NextFlow!
 - 💬 Ask me about: Anything! I'll try and help as best as I can!
 - 📫 How to reach me: LinkedIn
 - ⚡ Fun fact: I went to high school in China! And my profile picture is AI generated (surprise!).
+
+## :file_folder: Code
+- [aligners](https://github.com/jamesboot/aligners): alignment scripts for STAR, bismark, Cell Ranger and more
+- [utilities](https://github.com/jamesboot/utilities): small command-line tools for sequencing and single-cell data
+- [RNAseq](https://github.com/jamesboot/RNAseq): bulk RNA-seq analysis scripts
+- [spatial](https://github.com/jamesboot/spatial): CosMx, GeoMx and Visium analysis scripts
+- [shape](https://github.com/jamesboot/shape): RNA SHAPE pipeline
+- [metagenomics](https://github.com/jamesboot/metagenomics): Kraken and MetaPhlAn scripts
+- [rocker](https://github.com/jamesboot/rocker): RStudio on an HPC with Singularity
 
 ## :pencil: Key publications
 - https://doi.org/10.7554/eLife.77335
